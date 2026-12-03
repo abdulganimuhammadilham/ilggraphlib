@@ -1,6 +1,6 @@
 <?php
 
-class igraphlib{
+class ilggraphlib{
   protected $vertice_src  = array();
   protected $vertice_dest = array();
   protected $edge_status = array();
